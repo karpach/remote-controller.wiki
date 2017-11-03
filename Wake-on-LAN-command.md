@@ -1,1 +1,1 @@
-Description
+The command gives the ability to wake up a computer on a local network.
