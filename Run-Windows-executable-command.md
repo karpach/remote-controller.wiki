@@ -1,1 +1,1 @@
-The command gives the ability to run windows executable on the host of the application.
+The command gives the ability to run windows executable on the application host machine.
