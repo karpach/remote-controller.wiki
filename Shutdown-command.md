@@ -1,1 +1,1 @@
-Description
+The command gives the ability to shutdown, hibernate, suspend or restart the application host machine.
