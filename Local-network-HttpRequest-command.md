@@ -1,1 +1,1 @@
-Description
+The command gives the ability to send HTTP request to the computer on a local network.
