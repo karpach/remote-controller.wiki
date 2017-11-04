@@ -7,4 +7,4 @@ The project is a windows application, which gives an ability to run commands fro
 * [[Shutdown command]]
 
 # Settings
-See [settings page]([Settings]).
+See [settings page](Settings).
