@@ -1,4 +1,4 @@
-[[Settings]]
+## [[Settings]]
 ## Commands
 * [[Wake-on-LAN command]]
 * [[Local network HttpRequest command]]
