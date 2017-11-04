@@ -5,3 +5,5 @@ The project is a windows application, which gives an ability to run commands fro
 * [[Local network HttpRequest command]]
 * [[Run Windows executable command]]
 * [[Shutdown command]]
+
+## [[Settings]]
