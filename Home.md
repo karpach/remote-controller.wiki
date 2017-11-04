@@ -8,5 +8,3 @@ The project is a windows application, which gives an ability to run commands fro
 
 # Settings
 See [settings page](Settings).
-
-see [test](Local-network-HttpRequest-command)
