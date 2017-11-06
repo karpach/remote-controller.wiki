@@ -2,7 +2,7 @@ The project is a windows application, which gives an ability to run commands fro
 
 # Commands
 * [[Wake-on-LAN command]]
-* [[Local network HttpRequest command]]
+* [[Http Request command]]
 * [[Run Windows executable command]]
 * [[Shutdown command]]
 
