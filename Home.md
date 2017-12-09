@@ -5,8 +5,8 @@ The project is a windows application, which gives an ability to run commands fro
 * [[Http Request command]]
 * [[Run Windows executable command]]
 * [[Shutdown command]]
-* [Google Keep command](/keep-command)
-* [Google ChromeCast command](/chromecast-command)
+* [Google Keep command](karpach/keep-command)
+* [Google ChromeCast command](karpach/chromecast-command)
 
 # Settings
 See [settings page](Settings).
